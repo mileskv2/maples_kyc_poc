@@ -1,0 +1,1064 @@
+{
+ "files": [
+  {
+   "investor_id": "INV-002",
+   "name": "upload_1.jpg",
+   "actual": "passport",
+   "predicted": "passport",
+   "fields": {
+    "document_type": "passport",
+    "surname": "Vidal",
+    "given_names": "Daniel, Thibault",
+    "date_of_birth": "1947-10-01",
+    "nationality": "GAL",
+    "document_number": "MA400PC73",
+    "expiry_date": "2031-08-06",
+    "street": "rue Dominique Benoit",
+    "city": "17656 Lebreton"
+   },
+   "seconds": 52.6,
+   "replies": [
+    "{\n  \"document_type\": \"passport\",\n  \"surname\": \"Vidal\",\n  \"given_names\": \"Daniel, Thibault\",\n  \"date_of_birth\": \"1947-10-01\",\n  \"nationality\": \"GAL\",\n  \"document_number\": \"MA400PC73\",\n  \"expiry_date\": \"2031-08-06\",\n  \"full_name\": null,\n  \"citizenship\": null,\n  \"street\": \"rue Dominique Benoit\",\n  \"city\": \"17656 Lebreton\",\n  \"ssn\": null,\n  \"phone\": null,\n  \"email\": null\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-002",
+   "name": "upload_2.pdf",
+   "actual": "subscription",
+   "predicted": "subscription",
+   "fields": {
+    "document_type": "subscription",
+    "surname": "Benoit",
+    "given_names": "Daniel Thibault",
+    "date_of_birth": "1947-10-01",
+    "full_name": "Daniel Thibault Vidal",
+    "citizenship": "GAL",
+    "street": "ruelle Dominique Benoit",
+    "city": "Lebreton",
+    "ssn": "928-70-2971",
+    "phone": "(270) 453-4577",
+    "email": "daniel.vidal@example.com"
+   },
+   "seconds": 52.4,
+   "replies": [
+    "{\n  \"document_type\": \"subscription\",\n  \"surname\": \"Benoit\",\n  \"given_names\": \"Daniel Thibault\",\n  \"date_of_birth\": \"1947-10-01\",\n  \"nationality\": null,\n  \"document_number\": null,\n  \"expiry_date\": null,\n  \"full_name\": \"Daniel Thibault Vidal\",\n  \"citizenship\": \"GAL\",\n  \"street\": \"ruelle Dominique Benoit\",\n  \"city\": \"Lebreton\",\n  \"ssn\": \"928-70-2971\",\n  \"phone\": \"(270) 453-4577\",\n  \"email\": \"daniel.vidal@example.com\"\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-001",
+   "name": "upload_1.jpg",
+   "actual": "passport",
+   "predicted": "passport",
+   "fields": {
+    "document_type": "passport",
+    "surname": "Matias",
+    "given_names": "Kelly, Vitória",
+    "date_of_birth": "1970-02-03",
+    "nationality": "VAL",
+    "document_number": "AI7S9DZ58",
+    "expiry_date": "2031-01-19"
+   },
+   "seconds": 31.2,
+   "replies": [
+    "{\n  \"document_type\": \"passport\",\n  \"surname\": \"Matias\",\n  \"given_names\": \"Kelly, Vitória\",\n  \"date_of_birth\": \"1970-02-03\",\n  \"nationality\": \"VAL\",\n  \"document_number\": \"AI7S9DZ58\",\n  \"expiry_date\": \"2031-01-19\",\n  \"full_name\": null,\n  \"citizenship\": null,\n  \"street\": null,\n  \"city\": null,\n  \"ssn\": null,\n  \"phone\": null,\n  \"email\": null\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-001",
+   "name": "upload_2.jpg",
+   "actual": "subscription",
+   "predicted": "subscription",
+   "fields": {
+    "document_type": "subscription",
+    "surname": "Matias",
+    "given_names": "Kelly Vitoria",
+    "date_of_birth": "1970-03-02",
+    "nationality": "VAL",
+    "full_name": "Kelly Vitoria Matias",
+    "citizenship": "VAL",
+    "street": "5346 Mcgrath Springs",
+    "city": "East Michael",
+    "ssn": "954-92-2389"
+   },
+   "seconds": 47.8,
+   "replies": [
+    "{\n  \"document_type\": \"subscription\",\n  \"surname\": \"Matias\",\n  \"given_names\": \"Kelly Vitoria\",\n  \"date_of_birth\": \"1970-03-02\",\n  \"nationality\": \"VAL\",\n  \"document_number\": null,\n  \"expiry_date\": null,\n  \"full_name\": \"Kelly Vitoria Matias\",\n  \"citizenship\": \"VAL\",\n  \"street\": \"5346 Mcgrath Springs\",\n  \"city\": \"East Michael\",\n  \"ssn\": \"954-92-2389\",\n  \"phone\": null,\n  \"email\": null\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-005",
+   "name": "upload_1.jpg",
+   "actual": "passport",
+   "predicted": "passport",
+   "fields": {
+    "document_type": "passport",
+    "surname": "Jorlink",
+    "given_names": "Cornelis, Ben",
+    "date_of_birth": "1956-06-08",
+    "nationality": "LEM",
+    "document_number": "KM6H8YK60",
+    "expiry_date": "2032-05-16"
+   },
+   "seconds": 30.2,
+   "replies": [
+    "{\n  \"document_type\": \"passport\",\n  \"surname\": \"Jorlink\",\n  \"given_names\": \"Cornelis, Ben\",\n  \"date_of_birth\": \"1956-06-08\",\n  \"nationality\": \"LEM\",\n  \"document_number\": \"KM6H8YK60\",\n  \"expiry_date\": \"2032-05-16\",\n  \"full_name\": null,\n  \"citizenship\": null,\n  \"street\": null,\n  \"city\": null,\n  \"ssn\": null,\n  \"phone\": null,\n  \"email\": null\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-005",
+   "name": "upload_2.pdf",
+   "actual": "subscription",
+   "predicted": "subscription",
+   "fields": {
+    "document_type": "subscription",
+    "full_name": "Cornelis Ben Jorlink",
+    "citizenship": "LEM",
+    "street": "16877 Krista Fork Apt. 281",
+    "city": "Millerton",
+    "ssn": "953-63-4207"
+   },
+   "seconds": 42.1,
+   "replies": [
+    "{\n  \"document_type\": \"subscription\",\n  \"full_name\": \"Cornelis Ben Jorlink\",\n  \"date_of_birth\": null,\n  \"citizenship\": \"LEM\",\n  \"street\": \"16877 Krista Fork Apt. 281\",\n  \"city\": \"Millerton\",\n  \"ssn\": \"953-63-4207\",\n  \"phone\": null,\n  \"email\": null\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-012",
+   "name": "upload_1.jpg",
+   "actual": "id_card",
+   "predicted": "id_card",
+   "fields": {
+    "document_type": "id_card",
+    "surname": "Gehringer",
+    "given_names": "Denise",
+    "date_of_birth": "1998-03-15",
+    "nationality": "BRD",
+    "document_number": "TW767SF8666",
+    "expiry_date": "2028-09-22"
+   },
+   "seconds": 39.6,
+   "replies": [
+    "{\n  \"document_type\": \"id_card\",\n  \"surname\": \"Gehringer\",\n  \"given_names\": \"Denise\",\n  \"date_of_birth\": \"1998-03-15\",\n  \"nationality\": \"BRD\",\n  \"document_number\": \"TW767SF8666\",\n  \"expiry_date\": \"2028-09-22\",\n  \"full_name\": null,\n  \"citizenship\": null,\n  \"street\": null,\n  \"city\": null,\n  \"ssn\": null,\n  \"phone\": null,\n  \"email\": null\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-012",
+   "name": "upload_2.jpg",
+   "actual": "id_card",
+   "predicted": "id_card",
+   "fields": {
+    "document_type": "id_card",
+    "surname": "GEHRINGER",
+    "given_names": "DENISE",
+    "date_of_birth": "2018-09-23",
+    "document_number": "IDBRDTW767SF86<662<<<<<<<<<<<<<<<<<<<9803156F2809229BRD<<<<<<<<<<<<<<<<<<<4",
+    "full_name": "GEHRINGER DENISE",
+    "street": "Paulo-Biggen-Platz 2",
+    "city": "Bad Krüden"
+   },
+   "seconds": 45.4,
+   "replies": [
+    "{\n  \"document_type\": \"id_card\",\n  \"surname\": \"GEHRINGER\",\n  \"given_names\": \"DENISE\",\n  \"date_of_birth\": \"2018-09-23\",\n  \"nationality\": \"null\",\n  \"document_number\": \"IDBRDTW767SF86<662<<<<<<<<<<<<<<<<<<<9803156F2809229BRD<<<<<<<<<<<<<<<<<<<4\",\n  \"expiry_date\": \"null\",\n  \"full_name\": \"GEHRINGER DENISE\",\n  \"citizenship\": \"null\",\n  \"street\": \"Paulo-Biggen-Platz 2\",\n  \"city\": \"Bad Krüden\",\n  \"ssn\": \"null\",\n  \"phone\": \"null\",\n  \"email\": \"null\"\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-012",
+   "name": "upload_3.pdf",
+   "actual": "subscription",
+   "predicted": "subscription",
+   "fields": {
+    "document_type": "subscription",
+    "full_name": "Denise Townsend",
+    "date_of_birth": "1998-03-15",
+    "street": "Paulo-Biggen-Platz 2",
+    "city": "Bad Kruden",
+    "ssn": "928-63-6635",
+    "phone": "(362) 515-5788",
+    "email": "denise.gehringer@example.com"
+   },
+   "seconds": 45.4,
+   "replies": [
+    "{\n  \"document_type\": \"subscription\",\n  \"full_name\": \"Denise Townsend\",\n  \"date_of_birth\": \"1998-03-15\",\n  \"citizenship\": null,\n  \"street\": \"Paulo-Biggen-Platz 2\",\n  \"city\": \"Bad Kruden\",\n  \"ssn\": \"928-63-6635\",\n  \"phone\": \"(362) 515-5788\",\n  \"email\": \"denise.gehringer@example.com\"\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-024",
+   "name": "upload_1.jpg",
+   "actual": "id_card",
+   "predicted": "id_card",
+   "fields": {
+    "document_type": "id_card",
+    "surname": "Schmid",
+    "given_names": "Ester, Amela",
+    "date_of_birth": "1996-07-13",
+    "nationality": "BRD",
+    "document_number": "ETB20YE3288",
+    "expiry_date": "2029-10-29",
+    "full_name": "Schmid, Ester, Amela",
+    "citizenship": "BRD",
+    "street": "S.E.",
+    "city": "Kaufmann"
+   },
+   "seconds": 31.5,
+   "replies": [
+    "{\n  \"document_type\": \"id_card\",\n  \"surname\": \"Schmid\",\n  \"given_names\": \"Ester, Amela\",\n  \"date_of_birth\": \"1996-07-13\",\n  \"nationality\": \"BRD\",\n  \"document_number\": \"ETB20YE3288\",\n  \"expiry_date\": \"2029-10-29\",\n  \"full_name\": \"Schmid, Ester, Amela\",\n  \"citizenship\": \"BRD\",\n  \"street\": \"S.E.\",\n  \"city\": \"Kaufmann\",\n  \"ssn\": null,\n  \"phone\": null,\n  \"email\": null\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-024",
+   "name": "upload_2.jpg",
+   "actual": "id_card",
+   "predicted": "id_card",
+   "fields": {
+    "document_type": "id_card",
+    "surname": "SCHMID",
+    "given_names": "ESTER AMELA",
+    "date_of_birth": "1960-07-13",
+    "nationality": "DEU",
+    "document_number": "IDBRDE620Y32<888",
+    "expiry_date": "2019-10-30",
+    "full_name": "Ester Amela Schmid",
+    "citizenship": "Germany",
+    "street": "Drewes-Weg 0",
+    "city": "Amberstadt",
+    "ssn": "63889 Ton"
+   },
+   "seconds": 29.7,
+   "replies": [
+    "{\n  \"document_type\": \"id_card\",\n  \"surname\": \"SCHMID\",\n  \"given_names\": \"ESTER AMELA\",\n  \"date_of_birth\": \"1960-07-13\",\n  \"nationality\": \"DEU\",\n  \"document_number\": \"IDBRDE620Y32<888\",\n  \"expiry_date\": \"2019-10-30\",\n  \"full_name\": \"Ester Amela Schmid\",\n  \"citizenship\": \"Germany\",\n  \"street\": \"Drewes-Weg 0\",\n  \"city\": \"Amberstadt\",\n  \"ssn\": \"63889 Ton\",\n  \"phone\": null,\n  \"email\": null\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-024",
+   "name": "upload_3.jpg",
+   "actual": "subscription",
+   "predicted": "subscription",
+   "fields": {
+    "document_type": "subscription",
+    "full_name": "Ester Amela Schmid",
+    "date_of_birth": "1997-07-13",
+    "street": "Helmut-Drewes-Weg 0",
+    "city": "Ton",
+    "ssn": "960-35-1110",
+    "phone": "(492) 790-5597",
+    "email": "ester.schmid@example.com"
+   },
+   "seconds": 45.0,
+   "replies": [
+    "{\n  \"document_type\": \"subscription\",\n  \"full_name\": \"Ester Amela Schmid\",\n  \"date_of_birth\": \"1997-07-13\",\n  \"citizenship\": null,\n  \"street\": \"Helmut-Drewes-Weg 0\",\n  \"city\": \"Ton\",\n  \"ssn\": \"960-35-1110\",\n  \"phone\": \"(492) 790-5597\",\n  \"email\": \"ester.schmid@example.com\"\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-009",
+   "name": "upload_1.jpg",
+   "actual": "id_card",
+   "predicted": "id_card",
+   "fields": {
+    "document_type": "id_card",
+    "surname": "Noack",
+    "given_names": "Philipp",
+    "date_of_birth": "1928-12-28",
+    "nationality": "BRD",
+    "document_number": "WA683FV5506",
+    "expiry_date": "2028-07-19"
+   },
+   "seconds": 27.2,
+   "replies": [
+    "{\n  \"document_type\": \"id_card\",\n  \"surname\": \"Noack\",\n  \"given_names\": \"Philipp\",\n  \"date_of_birth\": \"1928-12-28\",\n  \"nationality\": \"BRD\",\n  \"document_number\": \"WA683FV5506\",\n  \"expiry_date\": \"2028-07-19\",\n  \"full_name\": null,\n  \"citizenship\": null,\n  \"street\": null,\n  \"city\": null,\n  \"ssn\": null,\n  \"phone\": null,\n  \"email\": null\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-009",
+   "name": "upload_2.jpg",
+   "actual": "id_card",
+   "predicted": "id_card",
+   "fields": {
+    "document_type": "id_card",
+    "surname": "NOACK",
+    "given_names": "PHILIPP",
+    "date_of_birth": "1999-07-28",
+    "document_number": "IDBRDWA683FV55<065<<<<<<<<<<<<2812287M2807199BRD<<<<<<<<<<<<",
+    "street": "Klingelhöfer gasse 5/6",
+    "city": "Stümen"
+   },
+   "seconds": 45.5,
+   "replies": [
+    "{\n  \"document_type\": \"id_card\",\n  \"surname\": \"NOACK\",\n  \"given_names\": \"PHILIPP\",\n  \"date_of_birth\": \"1999-07-28\",\n  \"nationality\": \"null\",\n  \"document_number\": \"IDBRDWA683FV55<065<<<<<<<<<<<<2812287M2807199BRD<<<<<<<<<<<<\",\n  \"expiry_date\": \"null\",\n  \"full_name\": \"null\",\n  \"citizenship\": \"null\",\n  \"street\": \"Klingelhöfer gasse 5/6\",\n  \"city\": \"Stümen\",\n  \"ssn\": \"null\",\n  \"phone\": \"null\",\n  \"email\": \"null\"\n}"
+   ]
+  },
+  {
+   "investor_id": "INV-009",
+   "name": "upload_3.jpg",
+   "actual": "subscription",
+   "predicted": "subscription",
+   "fields": {
+    "document_type": "subscription",
+    "surname": "Noack",
+    "given_names": "Philipp",
+    "date_of_birth": "1928-12-28",
+    "nationality": "BRD",
+    "full_name": "Philipp Noack",
+    "citizenship": "BRD",
+    "street": "Klingelhofergasse 5/6",
+    "city": "82068 Stumen",
+    "ssn": "993-68-9092"
+   },
+   "seconds": 51.5,
+   "replies": [
+    "{\n  \"document_type\": \"subscription\",\n  \"surname\": \"Noack\",\n  \"given_names\": \"Philipp\",\n  \"date_of_birth\": \"1928-12-28\",\n  \"nationality\": \"BRD\",\n  \"document_number\": null,\n  \"expiry_date\": null,\n  \"full_name\": \"Philipp Noack\",\n  \"citizenship\": \"BRD\",\n  \"street\": \"Klingelhofergasse 5/6\",\n  \"city\": \"82068 Stumen\",\n  \"ssn\": \"993-68-9092\",\n  \"phone\": null,\n  \"email\": null\n}"
+   ]
+  }
+ ],
+ "fields": [
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "id",
+   "field": "surname",
+   "expected": "Vidal",
+   "value": "Vidal",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "id",
+   "field": "given_names",
+   "expected": "Daniel Thibault",
+   "value": "Daniel, Thibault",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "id",
+   "field": "date_of_birth",
+   "expected": "1947-10-01",
+   "value": "1947-10-01",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "id",
+   "field": "nationality",
+   "expected": "GAL",
+   "value": "GAL",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "id",
+   "field": "document_number",
+   "expected": "MA4O0PC73",
+   "value": "MA400PC73",
+   "correct": false
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "id",
+   "field": "expiry_date",
+   "expected": "2031-08-06",
+   "value": "2031-08-06",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "subscription",
+   "field": "full_name",
+   "expected": "Daniel Thibault Vidal",
+   "value": "Daniel Thibault Vidal",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "subscription",
+   "field": "date_of_birth",
+   "expected": "1947-10-01",
+   "value": "1947-10-01",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "subscription",
+   "field": "citizenship",
+   "expected": "GAL",
+   "value": "GAL",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "subscription",
+   "field": "street",
+   "expected": "ruelle Dominique Benoit",
+   "value": "ruelle Dominique Benoit",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "subscription",
+   "field": "city",
+   "expected": "17656 Lebreton",
+   "value": "Lebreton",
+   "correct": false
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "subscription",
+   "field": "ssn",
+   "expected": "928-70-2971",
+   "value": "928-70-2971",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "subscription",
+   "field": "phone",
+   "expected": "(270) 453-4577",
+   "value": "(270) 453-4577",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-002",
+   "id_kind": "passport",
+   "condition": "digital",
+   "document": "subscription",
+   "field": "email",
+   "expected": "daniel.vidal@example.com",
+   "value": "daniel.vidal@example.com",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-001",
+   "id_kind": "passport",
+   "condition": "photo",
+   "document": "id",
+   "field": "surname",
+   "expected": "Matias",
+   "value": "Matias",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-001",
+   "id_kind": "passport",
+   "condition": "photo",
+   "document": "id",
+   "field": "given_names",
+   "expected": "Kelly Vitória",
+   "value": "Kelly, Vitória",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-001",
+   "id_kind": "passport",
+   "condition": "photo",
+   "document": "id",
+   "field": "date_of_birth",
+   "expected": "1970-02-03",
+   "value": "1970-02-03",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-001",
+   "id_kind": "passport",
+   "condition": "photo",
+   "document": "id",
+   "field": "nationality",
+   "expected": "VAL",
+   "value": "VAL",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-001",
+   "id_kind": "passport",
+   "condition": "photo",
+   "document": "id",
+   "field": "document_number",
+   "expected": "AI7S9DZ58",
+   "value": "AI7S9DZ58",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-001",
+   "id_kind": "passport",
+   "condition": "photo",
+   "document": "id",
+   "field": "expiry_date",
+   "expected": "2031-01-19",
+   "value": "2031-01-19",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-001",
+   "id_kind": "passport",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "full_name",
+   "expected": "Kelly Vitoria Matias",
+   "value": "Kelly Vitoria Matias",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-001",
+   "id_kind": "passport",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "date_of_birth",
+   "expected": "1970-02-03",
+   "value": "1970-03-02",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-001",
+   "id_kind": "passport",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "citizenship",
+   "expected": "VAL",
+   "value": "VAL",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-001",
+   "id_kind": "passport",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "street",
+   "expected": "5346 Mcgrath Springs",
+   "value": "5346 Mcgrath Springs",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-001",
+   "id_kind": "passport",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "city",
+   "expected": "East Michael",
+   "value": "East Michael",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-001",
+   "id_kind": "passport",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "ssn",
+   "expected": "954-92-2389",
+   "value": "954-92-2389",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-005",
+   "id_kind": "passport",
+   "condition": "scanned",
+   "document": "id",
+   "field": "surname",
+   "expected": "Jorlink",
+   "value": "Jorlink",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-005",
+   "id_kind": "passport",
+   "condition": "scanned",
+   "document": "id",
+   "field": "given_names",
+   "expected": "Cornelis Ben",
+   "value": "Cornelis, Ben",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-005",
+   "id_kind": "passport",
+   "condition": "scanned",
+   "document": "id",
+   "field": "date_of_birth",
+   "expected": "1956-06-08",
+   "value": "1956-06-08",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-005",
+   "id_kind": "passport",
+   "condition": "scanned",
+   "document": "id",
+   "field": "nationality",
+   "expected": "LEM",
+   "value": "LEM",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-005",
+   "id_kind": "passport",
+   "condition": "scanned",
+   "document": "id",
+   "field": "document_number",
+   "expected": "KM6H8YK60",
+   "value": "KM6H8YK60",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-005",
+   "id_kind": "passport",
+   "condition": "scanned",
+   "document": "id",
+   "field": "expiry_date",
+   "expected": "2032-05-16",
+   "value": "2032-05-16",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-005",
+   "id_kind": "passport",
+   "condition": "scanned",
+   "document": "subscription",
+   "field": "full_name",
+   "expected": "Cornelis Ben Jorlink",
+   "value": "Cornelis Ben Jorlink",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-005",
+   "id_kind": "passport",
+   "condition": "scanned",
+   "document": "subscription",
+   "field": "citizenship",
+   "expected": "LEM",
+   "value": "LEM",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-005",
+   "id_kind": "passport",
+   "condition": "scanned",
+   "document": "subscription",
+   "field": "street",
+   "expected": "16877 Krista Fork Apt. 281",
+   "value": "16877 Krista Fork Apt. 281",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-005",
+   "id_kind": "passport",
+   "condition": "scanned",
+   "document": "subscription",
+   "field": "city",
+   "expected": "Millerton",
+   "value": "Millerton",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-005",
+   "id_kind": "passport",
+   "condition": "scanned",
+   "document": "subscription",
+   "field": "ssn",
+   "expected": "953-63-4207",
+   "value": "953-63-4207",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "id",
+   "field": "surname",
+   "expected": "Gehringer",
+   "value": "Gehringer",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "id",
+   "field": "given_names",
+   "expected": "Denise",
+   "value": "Denise",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "id",
+   "field": "date_of_birth",
+   "expected": "1998-03-15",
+   "value": "1998-03-15",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "id",
+   "field": "nationality",
+   "expected": "BRD",
+   "value": "BRD",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "id",
+   "field": "document_number",
+   "expected": "TW767SF8666",
+   "value": "TW767SF8666",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "id",
+   "field": "expiry_date",
+   "expected": "2028-09-22",
+   "value": "2028-09-22",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "subscription",
+   "field": "full_name",
+   "expected": "Denise Townsend",
+   "value": "Denise Townsend",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "subscription",
+   "field": "date_of_birth",
+   "expected": "1998-03-15",
+   "value": "1998-03-15",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "subscription",
+   "field": "street",
+   "expected": "Paulo-Biggen-Platz 2",
+   "value": "Paulo-Biggen-Platz 2",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "subscription",
+   "field": "city",
+   "expected": "01891 Bad Kruden",
+   "value": "Bad Kruden",
+   "correct": false
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "subscription",
+   "field": "ssn",
+   "expected": "928-63-6635",
+   "value": "928-63-6635",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "subscription",
+   "field": "phone",
+   "expected": "(362) 515-5788",
+   "value": "(362) 515-5788",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-012",
+   "id_kind": "id_card",
+   "condition": "scanned",
+   "document": "subscription",
+   "field": "email",
+   "expected": "denise.gehringer@example.com",
+   "value": "denise.gehringer@example.com",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "id",
+   "field": "surname",
+   "expected": "Schmid",
+   "value": "Schmid",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "id",
+   "field": "given_names",
+   "expected": "Ester Amela",
+   "value": "Ester, Amela",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "id",
+   "field": "date_of_birth",
+   "expected": "1996-07-13",
+   "value": "1996-07-13",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "id",
+   "field": "nationality",
+   "expected": "BRD",
+   "value": "BRD",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "id",
+   "field": "document_number",
+   "expected": "ET620YE3288",
+   "value": "ETB20YE3288",
+   "correct": false
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "id",
+   "field": "expiry_date",
+   "expected": "2029-10-29",
+   "value": "2029-10-29",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "full_name",
+   "expected": "Ester Amela Schmid",
+   "value": "Ester Amela Schmid",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "date_of_birth",
+   "expected": "1997-07-13",
+   "value": "1997-07-13",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "street",
+   "expected": "Helmut-Drewes-Weg 0",
+   "value": "Helmut-Drewes-Weg 0",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "city",
+   "expected": "63989 Ton",
+   "value": "Ton",
+   "correct": false
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "ssn",
+   "expected": "960-35-1110",
+   "value": "960-35-1110",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "phone",
+   "expected": "(492) 790-5597",
+   "value": "(492) 790-5597",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-024",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "email",
+   "expected": "ester.schmid@example.com",
+   "value": "ester.schmid@example.com",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-009",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "id",
+   "field": "surname",
+   "expected": "Noack",
+   "value": "Noack",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-009",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "id",
+   "field": "given_names",
+   "expected": "Philipp",
+   "value": "Philipp",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-009",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "id",
+   "field": "date_of_birth",
+   "expected": "1928-12-28",
+   "value": "1928-12-28",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-009",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "id",
+   "field": "nationality",
+   "expected": "BRD",
+   "value": "BRD",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-009",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "id",
+   "field": "document_number",
+   "expected": "WA683FV5506",
+   "value": "WA683FV5506",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-009",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "id",
+   "field": "expiry_date",
+   "expected": "2028-07-19",
+   "value": "2028-07-19",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-009",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "full_name",
+   "expected": "Philipp Noack",
+   "value": "Philipp Noack",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-009",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "date_of_birth",
+   "expected": "1928-12-28",
+   "value": "1928-12-28",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-009",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "citizenship",
+   "expected": "BRD",
+   "value": "BRD",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-009",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "street",
+   "expected": "Klingelhofergasse 5/6",
+   "value": "Klingelhofergasse 5/6",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-009",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "city",
+   "expected": "82068 Stumen",
+   "value": "82068 Stumen",
+   "correct": true
+  },
+  {
+   "investor_id": "INV-009",
+   "id_kind": "id_card",
+   "condition": "photo",
+   "document": "subscription",
+   "field": "ssn",
+   "expected": "993-68-9092",
+   "value": "993-68-9092",
+   "correct": true
+  }
+ ]
+}
