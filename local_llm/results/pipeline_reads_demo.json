@@ -1,0 +1,1172 @@
+{
+ "INV-001": {
+  "mrz": {
+   "surname": "MATIAS",
+   "given_names": "KELLY VITORIA",
+   "document_number": "AL7S9DZS8",
+   "nationality": "VAL",
+   "date_of_birth": "1970-03-02",
+   "sex": "F",
+   "expiry_date": "2031-01-19"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-002": {
+  "mrz": {
+   "surname": "VIDAL",
+   "given_names": "DANIEL THIBAULT",
+   "document_number": "MA400PC73",
+   "nationality": "GAL",
+   "date_of_birth": "1947-01-10",
+   "sex": "M",
+   "expiry_date": "2031-06-08"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "amber"
+  }
+ },
+ "INV-003": {
+  "mrz": {
+   "surname": "ABREU",
+   "given_names": "RENATASHELENA              KKKSS",
+   "document_number": "MO6COJLOS",
+   "nationality": "VAL",
+   "date_of_birth": "1930-09-02",
+   "sex": "F",
+   "expiry_date": "2033-01-19"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-004": {
+  "mrz": {
+   "surname": "NOGUEIRA",
+   "given_names": "BERNARDO ENZO EDUARDO",
+   "document_number": "BD8C8EL56",
+   "nationality": "VAL",
+   "date_of_birth": "1974-06-05",
+   "sex": "M",
+   "expiry_date": "2028-03-03"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": true
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-005": {
+  "mrz": {
+   "surname": "JORLINK",
+   "given_names": "CORNELIS BENK",
+   "document_number": "KM6H8YK60",
+   "nationality": "LEM",
+   "date_of_birth": "1956-08-06",
+   "sex": "M",
+   "expiry_date": "2032-05-16"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "green",
+   "expiry_date": "green"
+  }
+ },
+ "INV-006": {
+  "mrz": {
+   "surname": "IHSANOGLU",
+   "given_names": "MAYNURK",
+   "document_number": "FG8S3LZ77",
+   "nationality": "LEM",
+   "date_of_birth": "1927-07-24",
+   "sex": "F",
+   "expiry_date": "2027-05-23"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": true
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-007": {
+  "mrz": {
+   "surname": "DURMUS",
+   "given_names": "YALNKX",
+   "document_number": "PN112EZ28",
+   "nationality": "GAL",
+   "date_of_birth": "1934-06-18",
+   "sex": "F",
+   "expiry_date": "2030-07-25"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-008": {
+  "mrz": {
+   "surname": "RUIZ",
+   "given_names": "NOEMI",
+   "document_number": "QXOI5JN99",
+   "nationality": "GAL",
+   "date_of_birth": "1964-09-04",
+   "sex": "F",
+   "expiry_date": "2027-08-13"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-009": {
+  "mrz": {
+   "surname": "NOACK",
+   "given_names": "PHILIPP",
+   "document_number": "WA683FV5506",
+   "nationality": "BRD",
+   "date_of_birth": "1928-12-28",
+   "sex": "M",
+   "expiry_date": "2028-07-19"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": true
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "green",
+   "expiry_date": "green"
+  }
+ },
+ "INV-010": {
+  "mrz": {
+   "surname": "",
+   "given_names": "",
+   "document_number": "IM967RS11519",
+   "nationality": "BRD",
+   "date_of_birth": "1998-10-27",
+   "sex": "F",
+   "expiry_date": "2027-12-27"
+  },
+  "printed_found": {
+   "surname": false,
+   "given_names": false,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": true
+  },
+  "lights": {
+   "surname": "red",
+   "given_names": "red",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-011": {
+  "mrz": {
+   "surname": "GIMENEZ",
+   "given_names": "ERIC RAYMONDK",
+   "document_number": "MU7H3MH84",
+   "nationality": "GAL",
+   "date_of_birth": "1953-09-17",
+   "sex": "M",
+   "expiry_date": "2030-04-01"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "green",
+   "expiry_date": "amber"
+  }
+ },
+ "INV-012": {
+  "mrz": {
+   "surname": "GEHRINGER",
+   "given_names": "DENISE",
+   "document_number": "TW67SF86",
+   "nationality": "BRD",
+   "date_of_birth": "1998-03-15",
+   "sex": "F",
+   "expiry_date": "2028-09-22"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-013": {
+  "mrz": {
+   "surname": "VAN DEN BRAND",
+   "given_names": "JASPER KEANO JAMES",
+   "document_number": "XASVOXP87",
+   "nationality": "LEM",
+   "date_of_birth": "1998-10-02",
+   "sex": "M",
+   "expiry_date": "2031-03-04"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "amber"
+  }
+ },
+ "INV-014": {
+  "mrz": {
+   "surname": "VIDAL FERREIRAS CLAUDE AMELIE",
+   "given_names": "",
+   "document_number": "BSNOSO032",
+   "nationality": "GAL",
+   "date_of_birth": "1940-08-02",
+   "sex": "F",
+   "expiry_date": "2031-07-15"
+  },
+  "printed_found": {
+   "surname": false,
+   "given_names": false,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "amber",
+   "given_names": "red",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-015": {
+  "mrz": {
+   "surname": "HARDY",
+   "given_names": "ADRIEN AURORE",
+   "document_number": "CKS5B2ZR2",
+   "nationality": "ZGA",
+   "date_of_birth": null,
+   "sex": "9",
+   "expiry_date": null
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": false,
+   "nationality": false,
+   "date_of_birth": false,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": false,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "red",
+   "nationality": "amber",
+   "document_number": "amber",
+   "expiry_date": "red"
+  }
+ },
+ "INV-016": {
+  "mrz": {
+   "surname": "LEVY",
+   "given_names": "JOSEPHINEXMAGGIE",
+   "document_number": "KR8N9HV17",
+   "nationality": "GAL",
+   "date_of_birth": "1962-10-14",
+   "sex": "F",
+   "expiry_date": "2025-12-15"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": true
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "green",
+   "expiry_date": "red"
+  }
+ },
+ "INV-017": {
+  "mrz": {
+   "surname": "GUILLON",
+   "given_names": "MATHILDE AURORE JACQUELINES",
+   "document_number": "OF509AJ93",
+   "nationality": "GAL",
+   "date_of_birth": "1967-12-26",
+   "sex": "F",
+   "expiry_date": "2028-08-20"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-018": {
+  "mrz": {
+   "surname": "SCHMIDT",
+   "given_names": "ELISE",
+   "document_number": "ZH930J09102",
+   "nationality": "BRD",
+   "date_of_birth": "1954-02-23",
+   "sex": "F",
+   "expiry_date": "2031-05-10"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": true,
+   "nationality": false,
+   "date_of_birth": true,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "green",
+   "nationality": "amber",
+   "document_number": "amber",
+   "expiry_date": "amber"
+  }
+ },
+ "INV-019": {
+  "mrz": {
+   "surname": "BILGIN",
+   "given_names": "SIRAP KAYLIL",
+   "document_number": "XW2R3HW94",
+   "nationality": "VAL",
+   "date_of_birth": "1940-08-04",
+   "sex": "F",
+   "expiry_date": "2032-08-14"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": true
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "green",
+   "expiry_date": "green"
+  }
+ },
+ "INV-020": {
+  "mrz": {
+   "surname": "VERDA",
+   "given_names": "HELENA PIPPACKKKKKKKKEEEKSSEEEES",
+   "document_number": "HN79LOMI3",
+   "nationality": "BLE",
+   "date_of_birth": null,
+   "sex": "I",
+   "expiry_date": null
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": false,
+   "nationality": false,
+   "date_of_birth": false,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": false,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "red",
+   "nationality": "amber",
+   "document_number": "amber",
+   "expiry_date": "red"
+  }
+ },
+ "INV-021": {
+  "mrz": {
+   "surname": "ROGNER K",
+   "given_names": "MARITTA      SSSSSS",
+   "document_number": "O08560B4210",
+   "nationality": "BRD",
+   "date_of_birth": "1967-08-01",
+   "sex": "F",
+   "expiry_date": "2029-07-19"
+  },
+  "printed_found": {
+   "surname": false,
+   "given_names": false,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "amber",
+   "given_names": "amber",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-022": {
+  "mrz": {
+   "surname": "GERTZ TINTZMANN",
+   "given_names": "GUNTER KARL O",
+   "document_number": "NQ661AH9902",
+   "nationality": "BRD",
+   "date_of_birth": "2023-08-31",
+   "sex": "M",
+   "expiry_date": "2030-03-02"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": true
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "green",
+   "expiry_date": "amber"
+  }
+ },
+ "INV-023": {
+  "mrz": {},
+  "printed_found": {},
+  "checks": {},
+  "lights": {
+   "document": "red"
+  }
+ },
+ "INV-024": {
+  "mrz": {},
+  "printed_found": {},
+  "checks": {},
+  "lights": {
+   "document": "red"
+  }
+ },
+ "INV-025": {
+  "mrz": {
+   "surname": "VALLEE",
+   "given_names": "CHRISTINE",
+   "document_number": "NI6D3GQ31",
+   "nationality": "GAL",
+   "date_of_birth": "2023-08-17",
+   "sex": "F",
+   "expiry_date": "2032-06-08"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": true
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "green",
+   "expiry_date": "amber"
+  }
+ },
+ "INV-026": {
+  "mrz": {
+   "surname": "ZIMMER",
+   "given_names": "HANS WALTERK",
+   "document_number": "WW835VR6759",
+   "nationality": "BRD",
+   "date_of_birth": "1981-05-24",
+   "sex": "M",
+   "expiry_date": "2024-07-04"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "green",
+   "expiry_date": "red"
+  }
+ },
+ "INV-027": {
+  "mrz": {},
+  "printed_found": {},
+  "checks": {},
+  "lights": {
+   "document": "red"
+  }
+ },
+ "INV-028": {
+  "mrz": {
+   "surname": "NOGUEIRA",
+   "given_names": "DIANA DIANA FLORK",
+   "document_number": "QNOP6MT22",
+   "nationality": "VAL",
+   "date_of_birth": "1953-11-17",
+   "sex": "F",
+   "expiry_date": "2032-09-12"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "amber"
+  }
+ },
+ "INV-029": {
+  "mrz": {},
+  "printed_found": {},
+  "checks": {},
+  "lights": {
+   "document": "red"
+  }
+ },
+ "INV-030": {
+  "mrz": {
+   "surname": "MOHAUPT",
+   "given_names": "HANS PETER",
+   "document_number": "CY935B00571",
+   "nationality": "BRD",
+   "date_of_birth": "1943-07-03",
+   "sex": "M",
+   "expiry_date": "2029-11-22"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": true,
+   "nationality": false,
+   "date_of_birth": false,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "amber",
+   "nationality": "amber",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-031": {
+  "mrz": {
+   "surname": "BODIN",
+   "given_names": "LUC ADRTEN GABRIEL HONORE",
+   "document_number": "UK3F9BB39",
+   "nationality": "GAL",
+   "date_of_birth": "1993-04-28",
+   "sex": "M",
+   "expiry_date": "2030-01-19"
+  },
+  "printed_found": {
+   "surname": false,
+   "given_names": false,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "amber",
+   "given_names": "amber",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "amber"
+  }
+ },
+ "INV-032": {
+  "mrz": {
+   "surname": "PINTO",
+   "given_names": "LISANDRO MIGUEL",
+   "document_number": "Y13B20Q26",
+   "nationality": "VAL",
+   "date_of_birth": "1972-06-06",
+   "sex": "M",
+   "expiry_date": "2031-07-24"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-033": {
+  "mrz": {
+   "surname": "VAN KDE KOOIJ",
+   "given_names": "LEVI SENNA",
+   "document_number": "MG3L5RK54",
+   "nationality": "LEM",
+   "date_of_birth": "2000-07-21",
+   "sex": "M",
+   "expiry_date": "2032-06-09"
+  },
+  "printed_found": {
+   "surname": false,
+   "given_names": true,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": true
+  },
+  "lights": {
+   "surname": "amber",
+   "given_names": "green",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "green",
+   "expiry_date": "amber"
+  }
+ },
+ "INV-034": {
+  "mrz": {
+   "surname": "AKCA KARADENIZ",
+   "given_names": "SIDARS     S  K 5KSK SK",
+   "document_number": "PD3M6CB45",
+   "nationality": "VAL",
+   "date_of_birth": "1946-01-10",
+   "sex": "F",
+   "expiry_date": "2031-01-13"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": false,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": true
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "amber",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "green"
+  }
+ },
+ "INV-035": {
+  "mrz": {},
+  "printed_found": {},
+  "checks": {},
+  "lights": {
+   "document": "red"
+  }
+ },
+ "INV-036": {
+  "mrz": {},
+  "printed_found": {},
+  "checks": {},
+  "lights": {
+   "document": "red"
+  }
+ },
+ "INV-037": {
+  "mrz": {
+   "surname": "STIEBITZ KLOTZ",
+   "given_names": "ANICA SIBYLLE",
+   "document_number": "IW675UC3065",
+   "nationality": "BRD",
+   "date_of_birth": "1957-11-18",
+   "sex": "F",
+   "expiry_date": "2029-03-02"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "amber"
+  }
+ },
+ "INV-038": {
+  "mrz": {
+   "surname": "MEYER",
+   "given_names": "ALEXANDRA",
+   "document_number": "HLO1CHO0633",
+   "nationality": "BRD",
+   "date_of_birth": "1978-05-08",
+   "sex": "F",
+   "expiry_date": "2026-09-24"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": false,
+   "nationality": false,
+   "date_of_birth": false,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "amber",
+   "nationality": "amber",
+   "document_number": "amber",
+   "expiry_date": "red"
+  }
+ },
+ "INV-039": {
+  "mrz": {
+   "surname": "HORNICH",
+   "given_names": "LARISSA NELLY MAIKE",
+   "document_number": "KM9O89DRO",
+   "nationality": "BRD",
+   "date_of_birth": "1960-10-24",
+   "sex": "F",
+   "expiry_date": "2030-05-12"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": true,
+   "document_number": false,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": false
+  },
+  "checks": {
+   "document_number": false,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": false
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "green",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "amber",
+   "expiry_date": "amber"
+  }
+ },
+ "INV-040": {
+  "mrz": {
+   "surname": "MARQUES",
+   "given_names": "RUI FABLIO K  K KK KKKKKKKKKKK",
+   "document_number": "BB7R2MP55",
+   "nationality": "VAL",
+   "date_of_birth": "2001-01-17",
+   "sex": "M",
+   "expiry_date": "2028-09-18"
+  },
+  "printed_found": {
+   "surname": true,
+   "given_names": false,
+   "document_number": true,
+   "nationality": true,
+   "date_of_birth": true,
+   "expiry_date": true
+  },
+  "checks": {
+   "document_number": true,
+   "date_of_birth": true,
+   "expiry_date": true,
+   "composite": true
+  },
+  "lights": {
+   "surname": "green",
+   "given_names": "amber",
+   "date_of_birth": "green",
+   "nationality": "green",
+   "document_number": "green",
+   "expiry_date": "green"
+  }
+ }
+}

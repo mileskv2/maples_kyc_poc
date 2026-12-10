@@ -1,0 +1,11 @@
+Model: gemma3-4b (mlx-community/gemma-3-4b-it-4bit)
+Files classified correctly: 82/96 (85%)
+ID fields correct:           159/240 (66%)
+  passport                   92/150 (61%)
+  id_card                    67/90 (74%)
+Subscription fields correct: 148/283 (52%)
+  digital                    58/126 (46%)
+  scanned                    46/79 (58%)
+  photo                      44/78 (56%)
+Seconds per file:            17.3 average, 37.0 max
+Wrong values (read but incorrect): 140   Not found: 76

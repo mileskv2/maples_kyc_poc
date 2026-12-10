@@ -176,6 +176,99 @@ def confirm_in_print(mrz_fields, text):
     return found
 
 
+# ICAO 9303 sizes: an MRZ line spans about 89% of the document's width; a passport page (TD3)
+# is 125 x 88 mm, an ID card (TD1) 85.6 x 54 mm.
+MRZ_SHARE_OF_WIDTH = 0.89
+HEIGHT_PER_WIDTH = {"TD3": 88 / 125, "TD1": 54 / 85.6}
+MRZ_LENGTH = {"TD3": 44, "TD1": 30}
+
+
+def text_boxes(img, config="", min_conf=40):
+    """Each OCR'd line as (text, x0, y0, x1, y1), in pixels of img."""
+    data = pytesseract.image_to_data(img, config=config, output_type=pytesseract.Output.DICT)
+    lines = {}
+    for i, word in enumerate(data["text"]):
+        if not word.strip() or float(data["conf"][i]) < min_conf:
+            continue
+        key = (data["block_num"][i], data["par_num"][i], data["line_num"][i])
+        x0, y0 = data["left"][i], data["top"][i]
+        x1, y1 = x0 + data["width"][i], y0 + data["height"][i]
+        text, a, b, c, d = lines.get(key, ("", x1, y1, x0, y0))
+        lines[key] = (text + word, min(a, x0), min(b, y0), max(c, x1), max(d, y1))
+    return list(lines.values())
+
+
+def mrz_document_box(img, fmt):
+    """The document's outline, worked out from where the MRZ sits and the format's fixed proportions."""
+    # Tesseract scores long MRZ "words" at confidence 0, so keep everything it returns here
+    lines = [l for l in text_boxes(img, f"--psm 3 -c tessedit_char_whitelist={MRZ_CHARS}", min_conf=0)
+             if len(l[0]) >= 20 and l[0].count("<") >= 2]
+    if not lines:
+        return None
+    # Real MRZ lines are the widest text on the page; texture or a hologram can produce short
+    # '<'-heavy fragments, so keep only lines close to the widest one
+    widest = max(l[3] - l[1] for l in lines)
+    lines = [l for l in lines if l[3] - l[1] >= widest * 0.6]
+    x0 = min(l[1] for l in lines)
+    bottom = max(l[4] for l in lines)
+    # Measure character width, not line width: Tesseract often drops the trailing '<' run
+    char_width = max((l[3] - l[1]) / len(l[0]) for l in lines)
+    width = char_width * MRZ_LENGTH[fmt] / MRZ_SHARE_OF_WIDTH
+    if width < img.width * 0.25:
+        return None  # implausibly small: better to send the whole photo than a wrong crop
+    height = width * HEIGHT_PER_WIDTH[fmt]
+    left = x0 - width * (1 - MRZ_SHARE_OF_WIDTH) / 2
+    bottom += height * 0.08  # the MRZ sits a few millimetres above the bottom edge
+    return left, bottom - height, left + width, bottom
+
+
+def words_box(img):
+    """No MRZ (an ID card's front): the area where confident words were found."""
+    lines = [l for l in text_boxes(img) if len(l[0]) >= 3]
+    if len(lines) < 3:
+        return None
+    x0, y0 = min(l[1] for l in lines), min(l[2] for l in lines)
+    x1, y1 = max(l[3] for l in lines), max(l[4] for l in lines)
+    # The portrait has no text, so the words stop short of it. ICAO card fronts put the photo on the
+    # left: stretch the box leftwards to the card's 85.6 x 54 mm shape.
+    x0 = min(x0, x1 - (y1 - y0) * 85.6 / 54)
+    return x0, y0, x1, y1
+
+
+def matching_rotation(original, upright):
+    """read_side returns a processed, upright copy; find the turn that puts the colour original the same way."""
+    target = ImageOps.grayscale(upright).resize((48, 48))
+    best, best_diff = original, None
+    for angle in (0, 90, 270, 180):
+        rotated = original.rotate(angle, expand=True, fillcolor="white") if angle else original
+        if rotated.size != upright.size:
+            continue
+        diff = sum(abs(a - b) for a, b in zip(ImageOps.grayscale(rotated).resize((48, 48)).getdata(),
+                                              target.getdata()))
+        if best_diff is None or diff < best_diff:
+            best, best_diff = rotated, diff
+    return best
+
+
+def document_crop(path):
+    """The ID upright and cropped to the document, in colour, for readers that work best without the
+    background (vision LLMs shrink the whole photo to a fixed size, so the card's text gets tiny).
+    Falls back to the whole upright photo when no document outline can be found."""
+    fmt, _, _, upright, _ = read_side(path)
+    image = matching_rotation(ocr_size(page_images(path)[0]), upright)
+    box = mrz_document_box(upright, fmt) if fmt else words_box(upright)
+    if not box:
+        # No trustworthy outline usually means the turn was wrong too: send the photo as it came,
+        # so a failed crop can never be worse than no crop
+        return page_images(path)[0]
+    # The MRZ gives the outline directly; a card front's text stops well short of its edges
+    pad = 0.05 if fmt else 0.10
+    x0, y0, x1, y1 = box
+    dx, dy = (x1 - x0) * pad, (y1 - y0) * pad
+    box = (max(0, x0 - dx), max(0, y0 - dy), min(image.width, x1 + dx), min(image.height, y1 + dy))
+    return image.crop(tuple(int(v) for v in box))
+
+
 @lru_cache(maxsize=64)
 def read_side(path):
     """MRZ and upright image for one file. Cached: classification and extraction both need it."""

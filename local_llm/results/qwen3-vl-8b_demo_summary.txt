@@ -1,0 +1,11 @@
+Model: qwen3-vl-8b (mlx-community/Qwen3-VL-8B-Instruct-4bit)
+Files classified correctly: 95/96 (99%)
+ID fields correct:           207/240 (86%)
+  passport                   124/150 (83%)
+  id_card                    83/90 (92%)
+Subscription fields correct: 268/283 (95%)
+  digital                    119/126 (94%)
+  scanned                    75/79 (95%)
+  photo                      74/78 (95%)
+Seconds per file:            48.4 average, 103.6 max
+Wrong values (read but incorrect): 47   Not found: 1
