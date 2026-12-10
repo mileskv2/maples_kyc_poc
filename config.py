@@ -17,7 +17,7 @@ DATASET = DEMO if (DEMO / "labels.json").exists() else SAMPLES  # full set unles
 OUTPUT = Path("output")
 
 # Business rules (Maples' Cayman/CIMA matrix; confirm with the client)
-ADDRESS_MAX_AGE_DAYS = 90        # proof of address issued within 3 months
+ADDRESS_MAX_AGE_DAYS = 180       # proof of address issued within 6 months (Maples, Oct 27)
 OWNERSHIP_THRESHOLD = 0.10       # 10% (Canada/EU baseline is 25%)
 
 # Demo set

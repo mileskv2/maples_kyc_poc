@@ -25,8 +25,8 @@ For now: two document kinds (ID: passport or ID card; subscription agreement). M
 - **SEC forms: blank only.** Executed subscription agreements on EDGAR contain real investors' details.
 - **Proof of concept, not production.** No auth, deployment, databases or heavy infrastructure.
   Push back on scope creep.
-- Business rules are Maples' Cayman (CIMA) rules: proof of address within 90 days (unconfirmed vs a
-  "6 years" note), 10% ownership threshold (Canada/EU use 25%). Keep rules in `config.py`.
+- Business rules are Maples' Cayman (CIMA) rules: proof of address within 6 months
+  (180 days, confirmed by Maples Oct 27), 10% ownership threshold (Canada/EU use 25%). Keep rules in `config.py`.
 
 ## How code should be written
 
@@ -134,5 +134,4 @@ takes ~10 min.
 - Blank subscription agreement.
 - Are real submissions machine-readable or often blurry? (Our photo vs scan vs digital split answers
   "what if"; their answer tells us which number matters.)
-- 90 days vs "6 years" for proof of address.
 - LLM/API budget and any provider constraint (they use Microsoft Copilot).
